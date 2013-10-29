@@ -1,9 +1,9 @@
-# ServerSide JS
+## ServerSide JS
 Junction allows you to use JavaScript as a server side languages. You can store .js files in the specified "dynamic file folder" which is default "cgi-bin". Functions and variables used are local to that file only. The files are executes which each their own sandbox.
 
-# Serverside functions
+## Serverside functions
 Junction has some build-in functions which are present in the global scope of each ServerSide file.
-## General Functions
+### General Functions
 | Function | Description | Invocation |
 |:---------|:------------|:-----------|
-|`print(...);`| Adds the given data to the output content, generally this will be a string or something which can be casted to a string | print("<h1>Output</h1><br /> Show this");
+|`print(...);`| Adds the given data to the output content, generally this will be a string or something which can be casted to a string | `print("<h1>Output</h1><br /> Show this");`
