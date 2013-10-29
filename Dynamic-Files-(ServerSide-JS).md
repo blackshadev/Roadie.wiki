@@ -6,4 +6,6 @@ Junction has some build-in functions which are present in the global scope of ea
 ### General Functions
 | Function | Description | Invocation |
 |:---------|:------------|:-----------|
-|`print(...);`| Adds the given data to the output content, generally this will be a string or something which can be casted to a string | `print("<h1>Output</h1><br /> Show this");`
+|`print(...);`| Adds the given data to the output content, generally this will be a string or something which can be casted to a string | `print("<h1>Output</h1><br /> Show this");` |
+| `require(...);` | Requires a file. This is a straight reference to [NodeJs Require](http://nodejs.org/api/globals.html#globals_require) | `require("fs");` |
+| `setCookie(key, val, args, flags)` | Sets a cookie with the given key and value, both strings. The args argument is an object with key value pairs, and the flags is an array with the enabled flags | `setCookie("session_id","10122");` |
