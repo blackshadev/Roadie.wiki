@@ -25,5 +25,7 @@ Junction has some build-in functions which are present in the global scope of ea
 | `method()` | Get the method used by the user to send the data (GET, POST, ect.) | `if(client.method() === "POST") ` |
 | `data()` | Get the data sent by the user (if any). (reminder: the url query from the GET request is not data. Their for with most GET requests the data object is empty) | `var data= client.data(); ` |
 | `query()` | Get the search query used by the user in the url (http://.../page.js?id=x..)| `var query= client.query(); ` |
+| `cookies()` | Get the cookies sent from the user, they are stored as key value pair | `var cookies = client.cookies(); ` |
+| `all()` | Get the all the data the client sent to us, it stores everything above in one object with their keys corresponding to the method | `var allHeaders = client.all(); ` |
 
 
