@@ -1,9 +1,11 @@
 HttpError describes a Error occurred in the system. Commonly used for [[HttpContext]].error(err), where a instance of HttpError can be given as an argument.
 
 ### Usage within a WebService
+```javascript
     var HttpError = require("roadie").HttpError;  // Require to obtain the class
     var err = new HttpError(500, "Something somewhere went terribly wrong"); 
     this.ctx.error(err); // sends an error to the user.
+```
 
 ### Properties
 | Name | Description |
