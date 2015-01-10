@@ -1,0 +1,49 @@
+Whole roadies core evolves around having webservices to control the content which is served to the users. The programmer has full control over the incoming and outgoing data in these webservices, no restriction.
+
+Below a simple example of how to create a WebService, keep in mind that you need to actually add routes pointing towards your webservice in order for it to be accessible. The example below is also present in the default roadie example ```npm start```.
+
+```javascript
+var WebService = require("roadie.js").WebService;
+
+var $r = require("roadie");
+module.exports = $r.WebService.extend({
+    // Accessible in the example by /test/hallo/world/
+    halloworld: function() {
+        this.ctx.response.data("HalloWorld");
+        this.ctx.response.send();
+    },
+    // Accessible in the example by /test/{id}/
+    paramExample: function() {
+        this.ctx.response.data("<h1>Below a list of your route params</h1>");
+        var p  = this.ctx.request.parameters;
+        // List all parameters
+        for(var k in p) 
+            this.ctx.response.append(k + ": " + p[k] + "</ br>");
+        
+        this.ctx.response.send();
+    },
+    // Accessible in the example by /test/json/
+    getJson: function() {
+        var p = this.ctx.request.parameters;
+        this.ctx.response.header("Content-Type", "application/json");
+        this.ctx.response.data({"hallo": "world", "params": p});
+        this.ctx.response.send();
+    },
+    // Accessible in the example by /test/error/
+    error: function() {
+        var err = new $r.HttpError(403, "You will not pass!");
+        this.ctx.error(err);
+    },
+    // Accessible in example by /test/ with the post request
+    post: function() {
+        var ctx = this.ctx;
+        ctx.response.data("I got: <br />");
+
+        this.request.body(function(dat) {
+            ctx.response.append(dat);
+            ctx.response.send();
+        });
+    }
+});
+
+```
