@@ -50,7 +50,7 @@ var config = new $r.ConfigServer(server, { port: 4242 });
 // Add the routes
 server.addRoutes(routes);
 
-console.log("Go to http://localhost:8080/test/{anything}/ or http://localhost:8080/statics/test.html");
+console.log("Go to https://localhost:8080/test/{anything}/ or https://localhost:8080/statics/test.html");
 // Start both servers
 server.start();
 config.start();
