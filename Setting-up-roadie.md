@@ -38,7 +38,7 @@ var routes = ["routing.json", { "[GET,POST]/statics/*" : "static.js" }]
 var server = new $r.Server({
         port: 8080, root: "./webservices/",
         useHttps: true,
-        tslOptions: {
+        tlsOptions: {
             // For all options see http://nodejs.org/api/tls.html#tls_tls_createserver_options_secureconnectionlistener
             key : fs.readFileSync("./ssl/server.key"),
             cert: fs.readFileSync("./ssl/server.crt")
