@@ -3,8 +3,6 @@ Whole roadies core evolves around having webservices to control the content whic
 Below a simple example of how to create a WebService, keep in mind that you need to actually add routes pointing towards your webservice in order for it to be accessible. The example below is also present in the default roadie example ```npm start```.
 
 ```javascript
-var WebService = require("roadie.js").WebService;
-
 var $r = require("roadie");
 module.exports = $r.WebService.extend({
     // Accessible in the example by /test/hallo/world/
