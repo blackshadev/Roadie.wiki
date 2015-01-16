@@ -10,7 +10,7 @@ var $r = require("roadie");
 var routes = ["routing.json", { "[GET,POST]/statics/*" : "static.js" }]
 
 // HTTP server
-var server = new $r.Server({port: 8080, root: "./webservices/" });
+var server = new $r.Server({port: 8080, webserviceDir: "webservices/", root: __dirname  });
 // Create a config server to allow reloading via a config part instead of restarting the server
 var config = new $r.ConfigServer(server, { port: 4242 });
 
