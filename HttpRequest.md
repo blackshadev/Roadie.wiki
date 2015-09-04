@@ -4,6 +4,7 @@ Describes the incoming request from the user.
 | Name | Description |
 |------|-------------|
 | headers | Headers send to the user as an plain object. eg. { "Content-Type": "text/html" } |
+| queryParams | Dictionary of query parameters given in url |
 | parameters | The parameters given in the url via the routing system, stored as a plain object. |
 | uri | The left over URI resulted from a wildcard route |
 | routePath | The route taken with the url |
@@ -17,3 +18,4 @@ Describes the incoming request from the user.
 | body(callback, bin) | Gets the body of the request and calls the callback with the request body as first parameter, when bin is truely the data won't be casted to a string | 
 | header(key) | Returns the header with the given key as key in the headers object |
 | parameter(key) | Returns the parameter with the given key as key in the headers object |
+| query(key) | Gets a parameter out of the query string |
