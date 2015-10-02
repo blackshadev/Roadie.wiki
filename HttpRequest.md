@@ -3,7 +3,7 @@ Describes the incoming request from the user.
 ### Properties
 | Name | Description |
 |------|-------------|
-| headers | Headers send to the user as an plain object. eg. { "Content-Type": "text/html" } |
+| headers | Headers send to the user as an plain object. eg. { "content-type": "text/html" } |
 | queryParams | Dictionary of query parameters given in url |
 | parameters | The parameters given in the url via the routing system, stored as a plain object. |
 | uri | The left over URI resulted from a wildcard route |
